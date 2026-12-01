@@ -1,6 +1,6 @@
 # Power Grid Master
 
-Power Grid Master is a browser-based real-time strategy game about running a regional electricity grid. The player builds power plants, lays transmission lines and sends utility vehicles out to construct and maintain infrastructure. The goal is to keep a ring of settlements powered and growing, and in competitive mode to win control of them away from two AI power companies.
+Power Grid Master is a browser-based real-time strategy game about running a regional electricity grid. The player builds power plants, lays transmission lines and sends utility vehicles out to construct and maintain infrastructure. The goal is to keep a ring of settlements powered and growing, and in competitive mode to win control of them away from two power companies (Automata players).
 
 The whole game is a single HTML file with no dependencies. All terrain, buildings and vehicles are drawn procedurally on an HTML5 canvas.
 
